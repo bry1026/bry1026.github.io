@@ -1,37 +1,138 @@
 // All site content lives here. Edit this file, save, refresh. No build step.
-// Facts come from the "Puerto Rico Wedding Plan" page and the venues' own emails/PDFs.
+// Facts come from the venues' own emails, PDFs, and official websites.
 // Privacy: never put venue staff phone numbers or emails in this file (the site is public).
 
 window.SITE = {
-  updated: "Fri Nov 13, 2026",
+  updated: "Mon Nov 30, 2026",
   couple: "Bryan & Cristal",
-  date: { main: "Sat Nov 13, 2027", backup: "Sat Nov 20, 2027", guests: "about 100" },
+  date: { main: "Saturdays in Sept, Oct 2, or Nov 6, 2027", backup: "Sept 4, 11, 18, 25; Oct 2; Nov 6", guests: "about 100" },
 
   whereWeAre: [
-    "20 of 27 venues have replied. 4 have both Nov 13 and Nov 20 open.",
-    "Best value so far: La Mia Famiglia (Cabo Rojo). About $2,850 for 8 hrs, bring our own food and drinks, no corkage.",
-    "No date is held yet, and nothing has been paid.",
-    "Next step: lock a Thu–Sun scouting window, tour the top picks, then put a deposit on the winner (La Mia Famiglia holds a date with $500)."
+    "The plan is a fun party for about 100, not a fancy plated dinner, with an 8-hour rental and our own food and drinks when we can.",
+    "Original Saturdays Nov 13 and 20, 2027 are taken at several venues. Dates now in play: Sept 4, 11, 18 or 25, Oct 2, or Nov 6, 2027 (not Thanksgiving weekend).",
+    "Top pick is still La Mia Famiglia in Cabo Rojo (about $2,850 for 8 hrs, BYO food and drinks, no corkage).",
+    "Scouting trip is Thu Dec 3 – Sun Dec 6, 2026, likely arriving Thursday night. Tour requests and San Juan quotes have gone out. Nothing is booked, and no date is held.",
+    "Photos of every venue still in play are in the Venues tab, so you can decide what you actually want to see."
   ],
 
   needFromYou: [
-    { q: "Scouting trip planned for Thu Dec 3 – Sun Dec 6 (Nov 12–15 was too tight). OK?", options: ["Yes", "Another Thu–Sun"], note: "You prefer Thu–Sun over a full work week. Most venue offices are open Thu and Fri only on those trips. Hacienda Santiago tours are Mon/Tue, so it may need a special appointment or a skip." },
-    { q: "OK to fill in Hacienda Cadenas's web form?", options: ["Yes", "No"], note: "They only send prices through the contact form on their site." },
-    { q: "OK to send the tour-request drafts once dates are locked?", options: ["Yes", "No"], note: "Spanish drafts are ready. Nothing goes out until you approve." }
+    { q: "Confirm Hacienda Santiago’s tour for Sat Dec 5 at 8:30 AM?", options: ["Yes, confirm it", "No, skip Santiago"], note: "They made an exception to their usual Mon/Tue tour days. Dorado to Cabo Rojo is about a 2-hour drive, so a Saturday La Mia Famiglia visit around noon can still work." },
+    { q: "Which Thursday-night flight should we get ready to book?", options: ["Frontier 5 PM from FLL (~$228 for both)", "JetBlue 7:10 PM from FLL (~$434)", "I'll tell you another option"], note: "Nothing is booked until you say so. A Thursday-night arrival means Friday and Saturday tours only." }
   ],
 
-  // status: "both" = both dates open, "nov13" = Nov 13 open, "nov20" = Nov 20 only, "tbd" = date unconfirmed
+  // status: "both" = both original Nov dates open, "nov13" / "nov20" = those dates, "tbd" = date unconfirmed
   // ownFood / ownDrinks: true, false, or null (unknown)
-  // photos: file names inside images/<slug>/ (add screenshots here too)
+  // now: short latest status line shown on the venue card
+  // photos: file names inside images/<slug>/
   venues: [
-    { slug: "la-mia-famiglia", name: "Hacienda La Mia Famiglia", town: "Cabo Rojo", status: "both",
+    { slug: "la-mia-famiglia", name: "Hacienda La Mia Famiglia", town: "Cabo Rojo", status: "tbd",
       price: "About $2,850 for 8 hrs (est.)", priceNote: "$2,500 for 6 hrs; 7th hr $150, then $200/hr",
       ends: "Midnight", ownFood: true, ownDrinks: true, corkage: "No corkage",
       distance: "About 2.5 hrs from SJU (est.)",
-      take: "Video tour confirmed: Fri Nov 13 at 12:30 PM Eastern (1:30 PM Puerto Rico time); Judith will call from the hacienda. Ticks every box: covered gazebo for 100, our own food and drinks, cheap. $500 holds the date.",
+      take: "Top pick. Covered gazebo for 100, our own food and drinks, no corkage, cheap. $500 holds the date.",
+      now: "Tour offered Friday the 4th or Saturday the 5th from 12:00–3:30 PM — still being clarified which day Michelle meant.",
       includes: "Covered gazebo, bar, stage, 100 chairs, tables, ice, generator, security, A/C dressing room. Free on-site ceremony.",
       link: "https://haciendalmf.com", linkLabel: "haciendalmf.com",
-      photos: ["1.jpg","2.jpg","3.jpg","4.jpg"] },
+      photos: ["1.jpg","2.jpg","3.jpg","4.jpg","5.jpg","6.jpg"] },
+
+    { slug: "hacienda-santiago", name: "Hacienda Santiago", town: "Dorado", status: "tbd",
+      price: "Packages PDF; venue-only price not given", priceNote: "",
+      ends: "Not stated", ownFood: true, ownDrinks: true, corkage: "$7 per guest if we bring the alcohol (bartender, glasses, napkins and ice included; we supply liquor and mixers)",
+      distance: "About 35 min from SJU (est.)",
+      take: "Pretty gardens and a covered gazebo near San Juan. We can bring our own food and drinks. Nov 13 and 20, 2027 are booked.",
+      now: "Tour offered Sat Dec 5 at 8:30 AM (pending our confirmation). Open Sept 4, 18 and 25, 2027. BYO food and drinks; $7/guest corkage with bartender.",
+      link: "https://haciendasantiagopr.com/", linkLabel: "haciendasantiagopr.com",
+      photos: ["1.jpg","2.jpg","3.jpg","4.jpg","5.jpg"] },
+
+    { slug: "campo-rico", name: "Hacienda Campo Rico (Mi Casa)", town: "Carolina", status: "tbd",
+      price: "$11,484.50 for 8 hrs (Sept quote)", priceNote: "Includes A/C hall, kitchen, chairs, non-alcoholic bar. About $20K with their alcohol (est.)",
+      ends: "Not stated", ownFood: true, ownDrinks: false, corkage: "Their bar only; wine/champagne $20 per bottle",
+      distance: "About 15 min from SJU (est.)",
+      take: "A/C hall near the hotels is a great rain plan, but their bar makes it pricey. Caterer from their list.",
+      now: "Tour requested for Friday Dec 4 at 9 or 10 AM (or Thursday before 2 PM). Waiting for a reply. Also asked about the 2027 alternate Saturdays.",
+      link: "https://haciendacamporico.com/venue/", linkLabel: "haciendacamporico.com",
+      photos: ["1.jpg","2.jpg","3.jpg","4.jpg","5.jpg"] },
+
+    { slug: "siesta-alegre", name: "Hacienda Siesta Alegre", town: "Río Grande", status: "tbd",
+      price: "About $7,700 for 8 hrs (Sept rate, est.)", priceNote: "$5,500 for 6 hrs + 2 hrs $2,200; plus 22% service and 11.5% tax",
+      ends: "Not stated", ownFood: true, ownDrinks: false, corkage: "Their bar only",
+      distance: "About 40 min from SJU (est.)",
+      take: "Classic hacienda with a free bridal-suite night. Their bar is required. Need November prices.",
+      now: "Tour requested for Friday Dec 4 around noon or 1 PM (or Thursday afternoon). Waiting for a reply. Also asked about the alternate Saturdays.",
+      link: "https://haciendasiestaalegre.com/", linkLabel: "haciendasiestaalegre.com",
+      photos: ["1.jpg","2.jpg","3.jpg","4.jpg","5.jpg","6.jpg","7.jpg","8.jpg"] },
+
+    { slug: "casa-de-espana", name: "Casa de España", town: "Old San Juan", status: "tbd",
+      price: "$5,352 for 6 hrs (Sept quote)", priceNote: "1 extra hr max, $800",
+      ends: "Midnight (1 am with the extra hour)", ownFood: true, ownDrinks: true, corkage: "No corkage",
+      distance: "About 15 min from SJU (est.)",
+      take: "Best bring-your-own deal in the city, with an A/C salon (Salón de los Espejos) and a patio. Not a hacienda.",
+      now: "Tour requested for Friday Dec 4 at 2 or 3 PM (or Thursday afternoon). Also asked about Nov 6, the September Saturdays and Oct 2. Waiting for a reply.",
+      link: "https://www.casadeespanapr.com/bodas", linkLabel: "casadeespanapr.com",
+      photos: ["1.jpg","2.jpg","3.jpg","4.jpg","5.jpg","6.jpg"] },
+
+    { slug: "flmm", name: "Fundación Luis Muñoz Marín", town: "Trujillo Alto", status: "tbd",
+      price: "Space-only: Auditorio $1,983, Multiusos $2,638, Teodoro Vidal $3,263, plus IVU", priceNote: "Official rates as of March 1, 2025. Gardens/plazas about $1,038–$1,203 + IVU",
+      ends: "Not stated", ownFood: true, ownDrinks: true, corkage: "They rent the space empty; we bring everything",
+      distance: "About 25 min from SJU (est.)",
+      take: "The clearest published venue-only rental in the metro area, with indoor salons and historic gardens. Not a hotel dinner.",
+      now: "Empty-space rental. Open Sept 11, 18 and 25 and Oct 2, 2027. On Nov 6 only the Teodoro Vidal space is taken. Tour requested for Fri Dec 4 at 4 or 4:30 PM. Also asked about Sept 4.",
+      link: "https://luismunozmarin.org/alquila-un-espacio/", linkLabel: "luismunozmarin.org",
+      photos: ["1.jpg","2.jpg","3.jpg","4.jpg","5.jpg","6.jpg","7.jpg"] },
+
+    { slug: "casa-blanca", name: "Museo Casa Blanca", town: "Old San Juan", status: "tbd",
+      price: "Quote requested", priceNote: "ICP historic-house rental; no public price list",
+      ends: "Not stated", ownFood: null, ownDrinks: null, corkage: "Catering and alcohol rules not published",
+      distance: "About 20 min from SJU (est.)",
+      take: "A 16th-century garden in Old San Juan. Reception would be outdoors in the courtyard; indoor rooms are better for photos. Capacity may be tight at 100 for a seated dinner, and rain backup is weak.",
+      now: "Quote requested (with Asilo, through the ICP rentals office). Waiting for a reply.",
+      link: "https://www.icp.pr.gov/nuestros-espacios-de-alquiler/", linkLabel: "icp.pr.gov",
+      photos: ["1.jpg","2.jpg","3.jpg","4.jpg","5.jpg","6.jpg","7.jpg","8.jpg"] },
+
+    { slug: "asilo", name: "Asilo de Beneficencia", town: "Old San Juan", status: "tbd",
+      price: "Quote requested", priceNote: "ICP headquarters; no public price list",
+      ends: "Not stated", ownFood: null, ownDrinks: null, corkage: "Catering and alcohol rules not published",
+      distance: "About 20 min from SJU (est.)",
+      take: "A monumental 1840s building near El Morro, organized around two interior patios. More room than Casa Blanca, same booking office.",
+      now: "Quote requested (with Casa Blanca, through the ICP rentals office). Waiting for a reply.",
+      link: "https://www.icp.pr.gov/nuestros-espacios-de-alquiler/", linkLabel: "icp.pr.gov",
+      photos: ["1.jpg","2.jpg","3.jpg","4.jpg","5.jpg"] },
+
+    { slug: "la-princesa", name: "Edificio y Paseo La Princesa", town: "Old San Juan", status: "tbd",
+      price: "Quote requested", priceNote: "PRTC facility rental; no public price list",
+      ends: "Not stated", ownFood: true, ownDrinks: null, corkage: "You hire vendors and furnish the space; alcohol rules not published",
+      distance: "About 20 min from SJU (est.)",
+      take: "Historic waterfront setting you furnish and cater yourself — closer to a bring-your-own party than a hotel ballroom. Some spaces are outdoor and public-adjacent, and it is a government permit process.",
+      now: "Quote requested. Waiting for a reply.",
+      link: "https://tourism.pr.gov/use-of-prtc-facilities/", linkLabel: "tourism.pr.gov",
+      photos: ["1.jpg","2.jpg","3.jpg","4.jpg","5.jpg"] },
+
+    { slug: "veranda", name: "Veranda Rooftop", town: "Condado, San Juan", status: "tbd",
+      price: "Quote requested", priceNote: "Private rooftop for about 10–100 guests",
+      ends: "Not stated", ownFood: null, ownDrinks: null, corkage: "In-house kitchen is mentioned on their blog; BYO not confirmed",
+      distance: "About 15 min from SJU (est.)",
+      take: "A private Condado rooftop with ocean views, sized for about 100. Rain backup is the open question, and we still need to confirm food and bar rules.",
+      now: "Quote requested. Waiting for a reply.",
+      link: "https://www.verandarooftoppr.com/weddings", linkLabel: "verandarooftoppr.com",
+      photos: ["1.jpg","2.jpg","3.jpg","4.jpg","5.jpg","6.jpg","7.jpg"] },
+
+    { slug: "mapr", name: "Museo de Arte de Puerto Rico", town: "Santurce", status: "tbd",
+      price: "Quote requested", priceNote: "Gran Salón Triple-S (up to 200 banquet) and sculpture garden; salon is rented unfurnished",
+      ends: "Not stated", ownFood: null, ownDrinks: null, corkage: "Catering and alcohol rules not confirmed",
+      distance: "About 15 min from SJU (est.)",
+      take: "An art museum with a real indoor ballroom you furnish yourself, plus a sculpture garden for ceremony or cocktails. Confirm catering rules so it does not turn into a required in-house dinner.",
+      now: "Quote requested (follow-up to an earlier email they never answered). Waiting for a reply.",
+      link: "https://mapr.org/bodas-en-el-museo-de-arte-de-puerto-rico/", linkLabel: "mapr.org",
+      photos: ["1.jpg","2.jpg","3.jpg","4.jpg","5.jpg","6.jpg","7.jpg","8.jpg"] },
+
+    { slug: "bacardi", name: "Casa Bacardí Pavilion", town: "Cataño", status: "tbd",
+      price: "Quote after their event form", priceNote: "Pavilion holds 150–175 banquet or 200+ cocktail",
+      ends: "Not stated", ownFood: null, ownDrinks: null, corkage: "BYO drinks are the big open question at a rum distillery",
+      distance: "About 25 min from SJU, or ferry from Old San Juan (est.)",
+      take: "A genuinely fun, non-hotel reception under Félix Candela’s covered pavilion, with ocean views. Ranked lower because bring-your-own drinks may not be allowed.",
+      now: "They want the event request form filled out before they will quote: puertorico.tripleseat.com/party_request/29648.",
+      link: "https://www.bacardi.com/us/en/casa-bacardi/venue-hire/", linkLabel: "bacardi.com",
+      photos: ["1.jpg","2.jpg","3.jpg","4.jpg","5.jpg","6.jpg"] },
 
     { slug: "tres-casitas", name: "Hacienda Tres Casitas", town: "Cabo Rojo", status: "both",
       price: "Custom quote coming", priceNote: "Full-property buyout for 100",
@@ -41,14 +142,6 @@ window.SITE = {
       link: "https://haciendatrescasitas.com/wedding/", linkLabel: "haciendatrescasitas.com",
       photos: ["1.jpg","2.jpg","3.jpg","4.jpg"] },
 
-    { slug: "jardines-del-castillo", name: "Los Jardines del Castillo", town: "Trujillo Alto", status: "both",
-      price: "Package with their food (6 hrs)", priceNote: "Extra hours $700 + tax each; $1,070 holds the date",
-      ends: "Not stated", ownFood: false, ownDrinks: true, corkage: "No corkage; bartender included",
-      distance: "About 25 min from SJU (est.)",
-      take: "FaceTime tour confirmed: Fri Nov 13 at 12:00 PM Eastern (1:00 PM Puerto Rico time) with Carol Castillo. Closest to San Juan, covered tent, our own alcohol free. Their food is required.",
-      link: "https://www.instagram.com/losjardinesdelcastillo/", linkLabel: "Instagram",
-      photos: ["1.jpg","2.jpg","3.jpg","4.jpg","5.jpg"] },
-
     { slug: "marias-luxury-villa", name: "María's Luxury Villa", town: "Rincón", status: "both",
       price: "$10,543.50 for 3 nights", priceNote: "Includes the villa stay + $3,000 event fee; refundable deposit TBD. No 8-hr space-only option",
       ends: "Not stated", ownFood: true, ownDrinks: true, corkage: "Bring everything ourselves",
@@ -56,22 +149,6 @@ window.SITE = {
       take: "Beach villa for 100 with lodging for us. Pricier, and we bring every rental. (Its sister Villa Bajo Blanco only fits 40.)",
       link: "https://www.mariasbeach.com/", linkLabel: "mariasbeach.com",
       photos: ["1.jpg","2.jpg","3.jpg","4.jpg","5.jpg"] },
-
-    { slug: "hacienda-santiago", name: "Hacienda Santiago", town: "Dorado", status: "tbd",
-      price: "Packages PDF; venue-only price not given", priceNote: "",
-      ends: "Not stated", ownFood: null, ownDrinks: null, corkage: "Not answered",
-      distance: "About 35 min from SJU (est.)",
-      take: "Pretty gardens and a big covered gazebo near San Juan. Still need the date and BYO rules.",
-      link: "https://haciendasantiagopr.com/", linkLabel: "haciendasantiagopr.com",
-      photos: ["1.jpg","2.jpg","3.jpg"] },
-
-    { slug: "casa-de-espana", name: "Casa de España", town: "San Juan", status: "tbd",
-      price: "$5,352 for 6 hrs (Sept quote)", priceNote: "1 extra hr max, $800",
-      ends: "Midnight (1 am with the extra hour)", ownFood: true, ownDrinks: true, corkage: "No corkage",
-      distance: "About 15 min from SJU (est.)",
-      take: "Best bring-your-own deal in the city with an A/C salon. Not a hacienda. Need to ask about Nov 13.",
-      link: "https://www.casadeespanapr.com/bodas", linkLabel: "casadeespanapr.com",
-      photos: ["1.jpg","2.jpg","3.jpg","4.jpg"] },
 
     { slug: "villa-flor", name: "Hacienda Villa Flor", town: "Peñuelas", status: "tbd",
       price: "$1,700 for 8 hrs", priceNote: "Tables, chairs, stage, cleaning, parking for 100",
@@ -105,22 +182,6 @@ window.SITE = {
       link: "https://haciendavillasotomayor.com", linkLabel: "haciendavillasotomayor.com",
       photos: ["1.jpg","2.jpg","3.jpg","4.jpg"] },
 
-    { slug: "campo-rico", name: "Hacienda Campo Rico (Mi Casa)", town: "Carolina", status: "tbd",
-      price: "$11,484.50 for 8 hrs (Sept quote)", priceNote: "Includes A/C hall, kitchen, chairs, non-alcoholic bar. About $20K with their alcohol (est.)",
-      ends: "Not stated", ownFood: true, ownDrinks: false, corkage: "Their bar only; wine/champagne $20 per bottle",
-      distance: "About 15 min from SJU (est.)",
-      take: "A/C hall near the hotels is a great rain plan, but their bar makes it pricey. Caterer from their list.",
-      link: "https://haciendacamporico.com/venue/", linkLabel: "haciendacamporico.com",
-      photos: ["1.jpg","2.jpg","3.jpg","4.jpg","5.jpg"] },
-
-    { slug: "siesta-alegre", name: "Hacienda Siesta Alegre", town: "Río Grande", status: "tbd",
-      price: "About $7,700 for 8 hrs (Sept rate, est.)", priceNote: "$5,500 for 6 hrs + 2 hrs $2,200; plus 22% service and 11.5% tax",
-      ends: "Not stated", ownFood: true, ownDrinks: false, corkage: "Their bar only",
-      distance: "About 40 min from SJU (est.)",
-      take: "Classic hacienda with a free bridal-suite night. Their bar is required. Need November prices.",
-      link: "https://www.instagram.com/siestaalegrevenue/", linkLabel: "Instagram",
-      photos: ["1.jpg","2.jpg"] },
-
     { slug: "castillo-serralles", name: "Castillo Serrallés", town: "Ponce", status: "tbd",
       price: "$1,700 terrace, 6 pm–midnight", priceNote: "Published rates + 11.5% tax; ceremony area +$200–$500",
       ends: "Midnight", ownFood: true, ownDrinks: true, corkage: "No corkage",
@@ -139,6 +200,7 @@ window.SITE = {
   ],
 
   ruledOut: [
+    { name: "Los Jardines del Castillo (Trujillo Alto)", why: "Too expensive." },
     { name: "Hacienda Azucena (Río Grande)", why: "$45K all-inclusive, no venue-only price." },
     { name: "Hacienda El Lago (Cayey)", why: "Both dates booked." },
     { name: "Hacienda El Amanecer (Camuy)", why: "Both Saturdays booked; offered Sundays." },
@@ -157,6 +219,8 @@ window.SITE = {
   // Newest first. Copy an entry, change the fields, put it at the top.
   // tone: "good" (green), "wait" (amber), "bad" (red), or "" (neutral)
   journal: [
+    { date: "Nov 30", time: "12:15 PM", title: "Venue photos are on the site", text: "Every venue still in play now has a photo carousel of real pictures of the place, so you and Cristal can decide what you actually want to tour. Los Jardines del Castillo is marked ruled out (too expensive). The Gallery Inn was already out (max 40 for dinner).", tag: "Website", tone: "good" },
+    { date: "Nov 30", time: "11:00 AM", title: "Santiago offered Saturday at 8:30 AM", text: "Marianna can tour the hacienda this Saturday, Dec 5, at 8:30 AM — pending your confirmation. Sept 4, 18 and 25, 2027 are open. You can bring your own food and drinks; if you bring the alcohol there is a $7 per guest corkage that covers the bartender, glasses, napkins and ice. Nov 13 and 20 are booked.", tag: "Tour offer", tone: "good" },
     { date: "Nov 13", time: "10:53 AM", title: "La Mia Famiglia: video tour confirmed", text: "Judith Rodriguez confirmed a video tour today, Fri Nov 13, at 12:30 PM Eastern (1:30 PM Puerto Rico time). She will call from the hacienda. This is right after the Los Jardines del Castillo FaceTime at 12:00 PM Eastern.", tag: "Video tour", tone: "good" },
     { date: "Nov 12", time: "6:01 PM", title: "Video tours: one confirmed, five pending", text: "Confirmed: FaceTime with Los Jardines del Castillo (Trujillo Alto) on Fri Nov 13 at 12:00 PM Eastern (1:00 PM Puerto Rico time), with Carol Castillo. Video-tour requests went out Nov 12 to Hacienda Siesta Alegre, Hacienda Campo Rico, Casa de España, Hacienda Santiago and Hacienda La Mia Famiglia; still waiting on replies. Windows we asked for: Fri Nov 13, 12–1 PM or after 5 PM Eastern, or Sat Nov 14, 9 AM–noon Eastern.", tag: "Video tour", tone: "good" },
     { date: "Nov 6", time: "12:14 PM", title: "Scouting trip: prefer Thu–Sun", text: "You and Cristal want a Thursday-to-Sunday trip rather than a full work week. Site options and tour drafts were switched to Thu–Sun windows. No date is locked yet.", tag: "Preference", tone: "" },
@@ -186,23 +250,22 @@ window.SITE = {
   ],
 
   trip: {
-    dates: "Planned: Thu Dec 3 – Sun Dec 6 (tours not requested yet)",
-    note: "Draft plan for Thu–Sun (your preference). No tours are booked yet. On a Thu–Sun trip you get Thu and Fri for most venue offices; weekends are travel or optional look-sees. Hacienda Santiago's posted tours are Mon/Tue, so ask for a special slot or skip it.",
+    dates: "Scouting trip: Thu Dec 3 – Sun Dec 6, 2026. Thursday night arrival is likely (flight not booked yet).",
     days: [
-      { day: "Thu · Fly in + San Juan side", plan: "Morning flight to SJU if you can (JetBlue FLL ~6:25 am → ~10:00 am). Afternoon: Los Jardines del Castillo (Trujillo Alto) and optional Casa de España. Sleep in San Juan." },
-      { day: "Fri · West coast push", plan: "Leave early. Hacienda Villa Flor (Peñuelas), then Cabo Rojo for La Mia Famiglia and Tres Casitas (or split one to Saturday morning by appointment). Sleep in Cabo Rojo or Rincón." },
-      { day: "Sat · West coast / beach", plan: "María's Luxury Villa (Rincón) if Friday was packed, or a second Cabo Rojo tour. Drive back toward San Juan (~2.5 hrs)." },
-      { day: "Sun · Fly home", plan: "Morning flight. Put a deposit on the winner within days of getting home." }
+      { day: "Thu · Arrive", plan: "Evening flight into SJU. No Thursday tours planned if you land at night." },
+      { day: "Fri · Metro / east", plan: "Hoping to tour Campo Rico, Siesta Alegre, Casa de España, and Fundación Luis Muñoz Marín (asked for 4 or 4:30 PM). Times still depend on venue replies." },
+      { day: "Sat · Dorado then Cabo Rojo", plan: "Hacienda Santiago offered 8:30 AM (pending your OK). Then drive about 2 hours to Cabo Rojo for La Mia Famiglia, which offered Friday or Saturday 12:00–3:30 PM — still clarifying which day." },
+      { day: "Sun · Fly home", plan: "Morning flight. Nothing is booked until you say so." }
     ],
-    tour: ["Hacienda La Mia Famiglia", "Hacienda Tres Casitas", "Los Jardines del Castillo", "María's Luxury Villa", "Hacienda Villa Flor", "Casa de España (optional)", "Hacienda Santiago (only if they allow a Thu/Fri visit)"],
+    tour: ["Hacienda Santiago (Sat 8:30 AM, pending confirmation)", "Hacienda La Mia Famiglia (Fri or Sat 12:00–3:30 PM, being clarified)", "Hacienda Campo Rico (Mi Casa)", "Hacienda Siesta Alegre", "Casa de España", "Fundación Luis Muñoz Marín (asked for Fri 4–4:30 PM)"],
     flights: [
-      { route: "FLL → SJU · Nov 12–15", fare: "Frontier one-way Thu from ~$79; JetBlue from ~$99; nearby RT from ~$102 (Nov 6 check)", href: "https://www.google.com/travel/flights/search?tfs=EAAaHhIKMjAyNi0xMS0xMmoHCAESA0ZMTHIHCAESA1NKVRoeEgoyMDI2LTExLTE1agcIARIDU0pVcgcIARIDRkxMQAFIAZgBAQ&curr=USD&hl=en" },
-      { route: "FLL → SJU · Dec 3–6", fare: "Frontier nonstop RT from $376 for 2 ($188 each), 5:00 PM out; JetBlue from $474 incl. 6:15 AM. From MIA: $296 for 2 but lands 1:58 AM (Google Flights, Nov 5 check)", href: "https://www.google.com/travel/flights/search?tfs=EAAaHhIKMjAyNi0xMi0wM2oHCAESA0ZMTHIHCAESA1NKVRoeEgoyMDI2LTEyLTA2agcIARIDU0pVcgcIARIDRkxMQAFIAZgBAQ&curr=USD&hl=en" }
+      { route: "FLL → SJU · Dec 3–6", fare: "Frontier 5:00 PM nonstop from Fort Lauderdale, about $228 for both (cheapest Thursday-night option, checked Nov 26). JetBlue 7:10 PM from FLL about $434. Nothing is booked.", href: "https://www.google.com/travel/flights/search?tfs=EAAaHhIKMjAyNi0xMi0wM2oHCAESA0ZMTHIHCAESA1NKVRoeEgoyMDI2LTEyLTA2agcIARIDU0pVcgcIARIDRkxMQAFIAZgBAQ&curr=USD&hl=en" }
     ],
-    flightNote: "Round trip per person, nonstop estimates checked Fri Nov 6, 2026. Blackouts: Orlando through Sun Nov 8, engagement party Nov 20–22. Prices move fast. Rent a car at SJU: west-coast venues are about 2–2.5 hrs away.",
+    flightNote: "Round trip for two, checked late November 2026. Prices move fast. A car is needed: Santiago in Dorado is about 35 minutes from SJU; La Mia Famiglia in Cabo Rojo is about 2 hours from Dorado and 2.5 hours from SJU.",
     other: [
-      "Thu Nov 12 – Sun Nov 15: soonest after Orlando. Only Thu+Fri for most offices.",
-      "Thu Dec 3 – Sun Dec 6: after the engagement party. Same Thu+Fri office pattern."
+      "Thursday-night arrival means Friday and Saturday tours only.",
+      "Confirm Santiago’s Saturday 8:30 AM offer, and which day La Mia Famiglia meant by “viernes 5.”"
     ]
   }
 };
+

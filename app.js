@@ -20,10 +20,10 @@
     }).join("") + "</div>" +
     '<div class="quick"><a href="#venues">Venues<small>' + inPlay + " in play · " + bothOpen + ' both dates open</small></a>' +
     '<a href="#updates">Updates<small>Latest: ' + esc(S.journal[0].date) + '</small></a>' +
-    '<a href="#trip">Scouting trip<small>Nov 16–19 draft</small></a>' +
+    '<a href="#trip">Scouting trip<small>Dec 3–6, 2026</small></a>' +
     '<a href="#ruled-out">Ruled out<small>' + S.ruledOut.length + " venues</small></a></div>";
-  var days = Math.ceil((new Date(2027, 10, 13) - new Date()) / 864e5);
-  $("countdown").textContent = days > 0 ? days + " days to go" : "It's wedding time!";
+  var days = Math.ceil((new Date(2027, 8, 4) - new Date()) / 864e5);
+  $("countdown").textContent = days > 0 ? days + " days to the first Saturday in play (Sept 4, 2027)" : "It's wedding time!";
 
   // ---------- Venues ----------
   var filter = "all", mode = "cards";
@@ -102,6 +102,7 @@
       '<div class="fact"><div class="k">Our own drinks</div><div class="v">' + yn(v.ownDrinks) + '</div><div class="n">' + esc(v.corkage) + "</div></div>" +
       (v.includes ? '<div class="fact wide"><div class="k">Included</div><div class="n">' + esc(v.includes) + "</div></div>" : "") +
       "</div>" +
+      (v.now ? '<div class="now">' + esc(v.now) + "</div>" : "") +
       '<div class="take"><b>Yanelis\'s take:</b> ' + esc(v.take) + "</div>" +
       '<a class="more" href="' + esc(v.link) + '" target="_blank" rel="noopener">More photos · ' + esc(v.linkLabel) + " ↗</a>" +
       "</div></article>";
@@ -170,7 +171,7 @@
     '<div class="box"><p class="muted" style="margin-top:0">' + esc(T.note) + '</p><ol class="steps">' +
     T.days.map(function (d) { return "<li><b>" + esc(d.day) + "</b>" + esc(d.plan) + "</li>"; }).join("") + "</ol></div>" +
     '<div class="box"><h2>Venues to tour</h2><div class="pill-list">' + T.tour.map(function (t) { return "<span>" + esc(t) + "</span>"; }).join("") + "</div></div>" +
-    '<div class="box"><h2>Flights (Nov 16–19)</h2>' + T.flights.map(function (f) { return '<div class="fl"><div><b>' + esc(f.route) + '</b><div class="muted">' + esc(f.fare) + '</div></div><a href="' + esc(f.href) + '" target="_blank" rel="noopener">Google Flights ↗</a></div>'; }).join("") +
+    '<div class="box"><h2>Flights</h2>' + T.flights.map(function (f) { return '<div class="fl"><div><b>' + esc(f.route) + '</b><div class="muted">' + esc(f.fare) + '</div></div><a href="' + esc(f.href) + '" target="_blank" rel="noopener">Google Flights ↗</a></div>'; }).join("") +
     '<p class="muted">' + esc(T.flightNote) + "</p></div>" +
     '<div class="box"><h2>Other date options</h2><ul>' + T.other.map(function (o) { return "<li>" + esc(o) + "</li>"; }).join("") + "</ul></div>";
 

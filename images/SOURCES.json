@@ -2,31 +2,45 @@
  "la-mia-famiglia": [
   {
    "file": "images/la-mia-famiglia/1.jpg",
-   "source": "https://img1.wsimg.com/isteam/ip/ef89a3c3-6414-441a-91e3-36aaf7ac5f98/WhatsApp%20Image%202020-07-23%20at%2010.31.51%20AM.jpeg/:/rs=w:960",
+   "source": "https://haciendalmf.com (official site)",
    "w": 960,
    "h": 641,
-   "kb": 118
+   "kb": 122
   },
   {
    "file": "images/la-mia-famiglia/2.jpg",
-   "source": "https://img1.wsimg.com/isteam/ip/ef89a3c3-6414-441a-91e3-36aaf7ac5f98/WhatsApp%20Image%202020-07-23%20at%2010.31.52%20AM.jpeg/:/rs=w:960",
+   "source": "https://haciendalmf.com (official site)",
    "w": 960,
    "h": 641,
-   "kb": 120
+   "kb": 124
   },
   {
    "file": "images/la-mia-famiglia/3.jpg",
-   "source": "https://img1.wsimg.com/isteam/ip/ef89a3c3-6414-441a-91e3-36aaf7ac5f98/WhatsApp%20Image%202020-07-23%20at%209.57.06%20AM.jpeg/:/rs=w:960",
+   "source": "https://haciendalmf.com (official site)",
    "w": 960,
    "h": 640,
-   "kb": 101
+   "kb": 105
   },
   {
    "file": "images/la-mia-famiglia/4.jpg",
-   "source": "https://img1.wsimg.com/isteam/ip/ef89a3c3-6414-441a-91e3-36aaf7ac5f98/f7c7f68b-7709-4fb1-8835-82f8151f53a0.jpg/:/rs=w:960",
+   "source": "https://haciendalmf.com (official site)",
    "w": 713,
    "h": 475,
-   "kb": 57
+   "kb": 59
+  },
+  {
+   "file": "images/la-mia-famiglia/5.jpg",
+   "source": "https://haciendalmf.com (official site, isteam image 12.35.22 PM)",
+   "w": 1400,
+   "h": 592,
+   "kb": 151
+  },
+  {
+   "file": "images/la-mia-famiglia/6.jpg",
+   "source": "https://haciendalmf.com (official site, isteam image 10.31.52 AM (1))",
+   "w": 1400,
+   "h": 934,
+   "kb": 269
   }
  ],
  "tres-casitas": [
@@ -166,68 +180,82 @@
  "casa-de-espana": [
   {
    "file": "images/casa-de-espana/1.jpg",
-   "source": "https://www.casadeespanapr.com/images/31514306153.jpg",
+   "source": "https://www.casadeespanapr.com/bodas",
    "w": 1080,
    "h": 720,
-   "kb": 146
+   "kb": 154
   },
   {
    "file": "images/casa-de-espana/2.jpg",
-   "source": "https://www.casadeespanapr.com/images/KM-BODA-350_boda-en-casa-espa%C3%B1a-viejo-san-juan1514392389.jpg",
+   "source": "https://www.casadeespanapr.com/bodas",
    "w": 1200,
    "h": 802,
-   "kb": 146
+   "kb": 184
   },
   {
    "file": "images/casa-de-espana/3.jpg",
-   "source": "https://www.casadeespanapr.com/images/11514306153.jpg",
+   "source": "https://www.casadeespanapr.com/bodas",
    "w": 1200,
    "h": 675,
-   "kb": 129
+   "kb": 134
   },
   {
    "file": "images/casa-de-espana/4.jpg",
-   "source": "https://www.casadeespanapr.com/images/21514306153.jpg",
+   "source": "https://www.casadeespanapr.com/bodas",
    "w": 720,
    "h": 960,
-   "kb": 116
+   "kb": 120
+  },
+  {
+   "file": "images/casa-de-espana/5.jpg",
+   "source": "https://www.casadeespanapr.com/assets/img/casaespanapr.jpg",
+   "w": 1141,
+   "h": 472,
+   "kb": 124
+  },
+  {
+   "file": "images/casa-de-espana/6.jpg",
+   "source": "https://www.casadeespanapr.com/assets/img/PIC00005.jpg",
+   "w": 600,
+   "h": 480,
+   "kb": 76
   }
  ],
  "campo-rico": [
   {
    "file": "images/campo-rico/1.jpg",
-   "source": "https://haciendacamporico.com/wp-content/uploads/2021/07/10.jpg",
+   "source": "https://haciendacamporico.com/venue/",
    "w": 661,
    "h": 496,
-   "kb": 63
+   "kb": 66
   },
   {
    "file": "images/campo-rico/2.jpg",
-   "source": "https://haciendacamporico.com/wp-content/uploads/2021/07/IMG-20160721-WA0010-1-1-1024x768.jpg",
+   "source": "https://haciendacamporico.com/venue/",
    "w": 1024,
    "h": 768,
-   "kb": 100
+   "kb": 105
   },
   {
    "file": "images/campo-rico/3.jpg",
-   "source": "https://haciendacamporico.com/wp-content/uploads/2021/07/WhatsApp-Image-2020-08-05-at-2.30.52-PM-1024x768.jpeg",
+   "source": "https://haciendacamporico.com/venue/",
    "w": 1024,
    "h": 768,
-   "kb": 103
+   "kb": 109
   },
   {
    "file": "images/campo-rico/4.jpg",
-   "source": "https://haciendacamporico.com/wp-content/uploads/2021/07/WhatsApp-Image-2020-08-05-at-2.34.46-PM-1024x768.jpeg",
+   "source": "https://haciendacamporico.com/venue/",
    "w": 1024,
    "h": 768,
-   "kb": 72
+   "kb": 76
   },
   {
    "file": "images/campo-rico/5.jpg",
-   "source": "https://haciendacamporico.com/wp-content/uploads/2021/07/5.jpg",
+   "source": "https://haciendacamporico.com/venue/",
    "w": 772,
    "h": 515,
-   "kb": 59
+   "kb": 61
   }
  ],
  "villa-sotomayor": [
@@ -360,24 +388,38 @@
  "hacienda-santiago": [
   {
    "file": "images/hacienda-santiago/1.jpg",
-   "source": "haciendasantiagopr.com",
+   "source": "https://haciendasantiagopr.com/",
    "w": 1200,
    "h": 900,
-   "kb": 161
+   "kb": 215
   },
   {
    "file": "images/hacienda-santiago/2.jpg",
-   "source": "haciendasantiagopr.com",
+   "source": "https://haciendasantiagopr.com/",
    "w": 1200,
    "h": 677,
-   "kb": 148
+   "kb": 155
   },
   {
    "file": "images/hacienda-santiago/3.jpg",
-   "source": "haciendasantiagopr.com",
+   "source": "https://haciendasantiagopr.com/",
    "w": 720,
    "h": 900,
-   "kb": 152
+   "kb": 182
+  },
+  {
+   "file": "images/hacienda-santiago/4.jpg",
+   "source": "https://static.wixstatic.com/media/ac13c1_60cfaeda453b4477924c91a9eae99416f000.jpg",
+   "w": 1276,
+   "h": 720,
+   "kb": 167
+  },
+  {
+   "file": "images/hacienda-santiago/5.jpg",
+   "source": "https://static.wixstatic.com/media/ac13c1_971862e30e654b40b4340ff0f3bd0110~mv2.jpg",
+   "w": 1080,
+   "h": 815,
+   "kb": 251
   }
  ],
  "marias-luxury-villa": [
@@ -423,14 +465,392 @@
    "source": "Siesta Alegre 2027 wedding brochure (emailed PDF)",
    "w": 1083,
    "h": 677,
-   "kb": 131
+   "kb": 136
   },
   {
    "file": "images/siesta-alegre/2.jpg",
    "source": "Siesta Alegre 2027 wedding brochure (emailed PDF)",
    "w": 662,
    "h": 416,
-   "kb": 83
+   "kb": 86
+  },
+  {
+   "file": "images/siesta-alegre/3.jpg",
+   "source": "https://camillefontz.com/hacienda-siesta-alegre/ (wedding gallery at this venue)",
+   "w": 1400,
+   "h": 933,
+   "kb": 246
+  },
+  {
+   "file": "images/siesta-alegre/4.jpg",
+   "source": "https://camillefontz.com/hacienda-siesta-alegre/ (wedding gallery at this venue)",
+   "w": 1400,
+   "h": 933,
+   "kb": 245
+  },
+  {
+   "file": "images/siesta-alegre/5.jpg",
+   "source": "https://camillefontz.com/hacienda-siesta-alegre/ (wedding gallery at this venue)",
+   "w": 1400,
+   "h": 933,
+   "kb": 240
+  },
+  {
+   "file": "images/siesta-alegre/6.jpg",
+   "source": "https://camillefontz.com/hacienda-siesta-alegre/ (wedding gallery at this venue)",
+   "w": 1400,
+   "h": 933,
+   "kb": 228
+  },
+  {
+   "file": "images/siesta-alegre/7.jpg",
+   "source": "https://camillefontz.com/hacienda-siesta-alegre/ (wedding gallery at this venue)",
+   "w": 1400,
+   "h": 933,
+   "kb": 234
+  },
+  {
+   "file": "images/siesta-alegre/8.jpg",
+   "source": "https://camillefontz.com/hacienda-siesta-alegre/ (wedding gallery at this venue)",
+   "w": 1400,
+   "h": 932,
+   "kb": 226
+  }
+ ],
+ "flmm": [
+  {
+   "file": "images/flmm/1.jpg",
+   "source": "https://luismunozmarin.org/wp-content/uploads/2021/06/salon-multiuso-alquila-un-espacio-puerto-rico.jpg",
+   "w": 1200,
+   "h": 800,
+   "kb": 229
+  },
+  {
+   "file": "images/flmm/2.jpg",
+   "source": "https://luismunozmarin.org/wp-content/uploads/2021/06/auditorio-alquila-un-espacio-puerto-rico.jpg",
+   "w": 1200,
+   "h": 800,
+   "kb": 183
+  },
+  {
+   "file": "images/flmm/3.jpg",
+   "source": "https://luismunozmarin.org/wp-content/uploads/2021/06/alquileres-de-espacios-puerto-rico-fundacion-luis-munoz-marin.jpg",
+   "w": 1400,
+   "h": 601,
+   "kb": 168
+  },
+  {
+   "file": "images/flmm/4.jpg",
+   "source": "https://luismunozmarin.org/wp-content/uploads/2020/06/Alquiler-de-espacios-Fundación-Luis-Muñoz-Marín.jpg",
+   "w": 1400,
+   "h": 788,
+   "kb": 244
+  },
+  {
+   "file": "images/flmm/5.jpg",
+   "source": "https://luismunozmarin.org/wp-content/uploads/2018/09/museo-flmm.jpg",
+   "w": 1400,
+   "h": 934,
+   "kb": 285
+  },
+  {
+   "file": "images/flmm/6.jpg",
+   "source": "https://luismunozmarin.org/wp-content/uploads/2019/08/parque-dona-ines-pdi.jpg",
+   "w": 1366,
+   "h": 768,
+   "kb": 164
+  },
+  {
+   "file": "images/flmm/7.jpg",
+   "source": "https://luismunozmarin.org/wp-content/uploads/2019/08/parque-dona-ines-banner.jpg",
+   "w": 1170,
+   "h": 330,
+   "kb": 77
+  }
+ ],
+ "casa-blanca": [
+  {
+   "file": "images/casa-blanca/1.jpg",
+   "source": "https://www.icp.pr.gov/wp-content/uploads/2018/12/DSC_0026.jpg (ICP rentals, Museo Casa Blanca)",
+   "w": 1400,
+   "h": 933,
+   "kb": 229
+  },
+  {
+   "file": "images/casa-blanca/2.jpg",
+   "source": "https://www.icp.pr.gov/wp-content/uploads/2018/12/DSC_0029.jpg (ICP rentals, Museo Casa Blanca)",
+   "w": 1400,
+   "h": 933,
+   "kb": 291
+  },
+  {
+   "file": "images/casa-blanca/3.jpg",
+   "source": "https://www.icp.pr.gov/wp-content/uploads/2018/12/DSC_0034.jpg (ICP rentals, Museo Casa Blanca)",
+   "w": 1400,
+   "h": 1002,
+   "kb": 404
+  },
+  {
+   "file": "images/casa-blanca/4.jpg",
+   "source": "https://www.icp.pr.gov/wp-content/uploads/2018/12/Sala-principal-CB.jpg (ICP rentals, Museo Casa Blanca)",
+   "w": 1400,
+   "h": 859,
+   "kb": 216
+  },
+  {
+   "file": "images/casa-blanca/5.jpg",
+   "source": "https://www.icp.pr.gov/wp-content/uploads/2018/12/Vista-Terraza-CB-3.jpg (ICP rentals, Museo Casa Blanca)",
+   "w": 1400,
+   "h": 932,
+   "kb": 255
+  },
+  {
+   "file": "images/casa-blanca/6.jpg",
+   "source": "https://www.icp.pr.gov/wp-content/uploads/2018/12/DSC_0039.jpg (ICP rentals, Museo Casa Blanca)",
+   "w": 1400,
+   "h": 933,
+   "kb": 402
+  },
+  {
+   "file": "images/casa-blanca/7.jpg",
+   "source": "https://www.icp.pr.gov/wp-content/uploads/2018/12/JoseRuizPhotography-CamilaSantiWeddingDay-350.jpg (ICP rentals, Museo Casa Blanca)",
+   "w": 1400,
+   "h": 933,
+   "kb": 312
+  },
+  {
+   "file": "images/casa-blanca/8.jpg",
+   "source": "https://www.icp.pr.gov/wp-content/uploads/2018/12/JoseRuizPhotography-CamilaSantiWeddingDay-481.jpg (ICP rentals, Museo Casa Blanca)",
+   "w": 1400,
+   "h": 933,
+   "kb": 352
+  }
+ ],
+ "asilo": [
+  {
+   "file": "images/asilo/1.jpg",
+   "source": "https://www.icp.pr.gov/wp-content/uploads/2018/12/sede-ICP03.jpg (ICP rentals, Sede / Asilo de Beneficencia)",
+   "w": 1400,
+   "h": 931,
+   "kb": 196
+  },
+  {
+   "file": "images/asilo/2.jpg",
+   "source": "https://www.icp.pr.gov/wp-content/uploads/2018/12/IMG_2746.jpg (ICP rentals, Sede / Asilo de Beneficencia)",
+   "w": 1400,
+   "h": 933,
+   "kb": 172
+  },
+  {
+   "file": "images/asilo/3.jpg",
+   "source": "https://www.icp.pr.gov/wp-content/uploads/2018/12/249A2883-1.jpg (ICP rentals, Sede / Asilo de Beneficencia)",
+   "w": 1400,
+   "h": 933,
+   "kb": 165
+  },
+  {
+   "file": "images/asilo/4.jpg",
+   "source": "https://www.icp.pr.gov/wp-content/uploads/2018/12/photo_4931830883967675498_y.jpg (ICP rentals, Sede / Asilo de Beneficencia)",
+   "w": 1280,
+   "h": 855,
+   "kb": 187
+  },
+  {
+   "file": "images/asilo/5.jpg",
+   "source": "https://www.icp.pr.gov/wp-content/uploads/2018/12/photo_4931830883967675253_y.jpg (ICP rentals, Sede / Asilo de Beneficencia)",
+   "w": 1280,
+   "h": 853,
+   "kb": 244
+  }
+ ],
+ "la-princesa": [
+  {
+   "file": "images/la-princesa/1.jpg",
+   "source": "https://tourism.pr.gov/wp-content/uploads/2024/10/edificio-la-princesa-min.jpeg",
+   "w": 1400,
+   "h": 535,
+   "kb": 130
+  },
+  {
+   "file": "images/la-princesa/2.jpg",
+   "source": "https://tourism.pr.gov/wp-content/uploads/2024/12/02-min.jpg",
+   "w": 651,
+   "h": 500,
+   "kb": 87
+  },
+  {
+   "file": "images/la-princesa/3.jpg",
+   "source": "https://tourism.pr.gov/wp-content/uploads/2024/12/01-min.jpg",
+   "w": 651,
+   "h": 500,
+   "kb": 66
+  },
+  {
+   "file": "images/la-princesa/4.jpg",
+   "source": "https://tourism.pr.gov/wp-content/uploads/2024/12/04-min.jpg",
+   "w": 651,
+   "h": 500,
+   "kb": 74
+  },
+  {
+   "file": "images/la-princesa/5.jpg",
+   "source": "https://tourism.pr.gov/wp-content/uploads/2024/12/03-min.jpg",
+   "w": 651,
+   "h": 500,
+   "kb": 81
+  }
+ ],
+ "veranda": [
+  {
+   "file": "images/veranda/1.jpg",
+   "source": "https://static.wixstatic.com/media/6ed8f8_e2f3d79446894da6b2c068cf6f700703~mv2.jpg (verandarooftoppr.com/ourspaces)",
+   "w": 1400,
+   "h": 933,
+   "kb": 205
+  },
+  {
+   "file": "images/veranda/2.jpg",
+   "source": "https://static.wixstatic.com/media/6ed8f8_f32c381306114a6394aa42c86c12c476f002.jpg (verandarooftoppr.com/ourspaces)",
+   "w": 1400,
+   "h": 788,
+   "kb": 180
+  },
+  {
+   "file": "images/veranda/3.jpg",
+   "source": "https://static.wixstatic.com/media/6ed8f8_e4fda0a9bed5441f80aa378f92e2521c~mv2.jpg (verandarooftoppr.com/ourspaces)",
+   "w": 1400,
+   "h": 932,
+   "kb": 195
+  },
+  {
+   "file": "images/veranda/4.jpg",
+   "source": "https://static.wixstatic.com/media/6ed8f8_296e8d2eba694659a82f71a62d1c68ee~mv2.jpg (verandarooftoppr.com/ourspaces)",
+   "w": 1400,
+   "h": 933,
+   "kb": 219
+  },
+  {
+   "file": "images/veranda/5.jpg",
+   "source": "https://static.wixstatic.com/media/6ed8f8_029e3b0187514894ba4d66633bf597ea~mv2.jpg (verandarooftoppr.com/ourspaces)",
+   "w": 1400,
+   "h": 933,
+   "kb": 247
+  },
+  {
+   "file": "images/veranda/6.jpg",
+   "source": "https://static.wixstatic.com/media/746c0a_0fecc8f8fee64b9f87426e5c32aa2cc6~mv2.jpg (verandarooftoppr.com/weddings)",
+   "w": 933,
+   "h": 1400,
+   "kb": 230
+  },
+  {
+   "file": "images/veranda/7.jpg",
+   "source": "https://static.wixstatic.com/media/746c0a_fa0e0f575ae64cc2a4cf838090020651~mv2.jpg (verandarooftoppr.com/weddings)",
+   "w": 1050,
+   "h": 1400,
+   "kb": 178
+  }
+ ],
+ "mapr": [
+  {
+   "file": "images/mapr/1.jpg",
+   "source": "https://mapr.org/wp-content/uploads/2026/07/Gran-Salon-Triple-S-Atrio-02.webp",
+   "w": 1400,
+   "h": 788,
+   "kb": 191
+  },
+  {
+   "file": "images/mapr/2.jpg",
+   "source": "https://mapr.org/wp-content/uploads/2026/07/Gran-Salon-Triple-S-Atrio-01.webp",
+   "w": 1400,
+   "h": 788,
+   "kb": 250
+  },
+  {
+   "file": "images/mapr/3.jpg",
+   "source": "https://mapr.org/wp-content/uploads/2026/07/Gran-Salon-Triple-S-Atrio-03.webp",
+   "w": 1400,
+   "h": 788,
+   "kb": 174
+  },
+  {
+   "file": "images/mapr/4.jpg",
+   "source": "https://mapr.org/wp-content/uploads/2026/07/1jardin.webp",
+   "w": 1400,
+   "h": 908,
+   "kb": 256
+  },
+  {
+   "file": "images/mapr/5.jpg",
+   "source": "https://mapr.org/wp-content/uploads/2026/07/2jardin.webp",
+   "w": 1400,
+   "h": 1050,
+   "kb": 397
+  },
+  {
+   "file": "images/mapr/6.jpg",
+   "source": "https://mapr.org/wp-content/uploads/2026/07/3jardin.webp",
+   "w": 1400,
+   "h": 932,
+   "kb": 253
+  },
+  {
+   "file": "images/mapr/7.jpg",
+   "source": "https://mapr.org/wp-content/uploads/2026/07/5jardin.webp",
+   "w": 1400,
+   "h": 678,
+   "kb": 227
+  },
+  {
+   "file": "images/mapr/8.jpg",
+   "source": "https://mapr.org/wp-content/uploads/2026/03/bodas-mapr-puerto-rico-mesa.webp",
+   "w": 933,
+   "h": 1400,
+   "kb": 214
+  }
+ ],
+ "bacardi": [
+  {
+   "file": "images/bacardi/1.jpg",
+   "source": "https://www.bacardi.com/us/en/casa-bacardi/venue-hire/ (FY25 Pavilion photo)",
+   "w": 1400,
+   "h": 934,
+   "kb": 249
+  },
+  {
+   "file": "images/bacardi/2.jpg",
+   "source": "https://www.bacardi.com/us/en/casa-bacardi/venue-hire/ (Pavilion event setup)",
+   "w": 701,
+   "h": 527,
+   "kb": 82
+  },
+  {
+   "file": "images/bacardi/3.jpg",
+   "source": "https://www.bacardi.com/us/en/casa-bacardi/venue-hire/",
+   "w": 1400,
+   "h": 778,
+   "kb": 245
+  },
+  {
+   "file": "images/bacardi/4.jpg",
+   "source": "https://www.bacardi.com/us/en/casa-bacardi/venue-hire/",
+   "w": 1400,
+   "h": 1050,
+   "kb": 260
+  },
+  {
+   "file": "images/bacardi/5.jpg",
+   "source": "https://www.bacardi.com/us/en/casa-bacardi/venue-hire/",
+   "w": 1400,
+   "h": 934,
+   "kb": 233
+  },
+  {
+   "file": "images/bacardi/6.jpg",
+   "source": "https://www.bacardi.com/us/en/casa-bacardi/venue-hire/",
+   "w": 1400,
+   "h": 933,
+   "kb": 192
   }
  ]
 }
